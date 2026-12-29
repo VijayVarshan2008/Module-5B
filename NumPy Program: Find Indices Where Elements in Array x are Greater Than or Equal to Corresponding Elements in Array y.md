@@ -32,3 +32,4 @@ print("Indices where x >= y:", indices)
 <img width="427" height="237" alt="image" src="https://github.com/user-attachments/assets/8e046f6c-5370-40b3-b92c-8a722a8539d2" />
 
 ## Result
+Thus, To write a Python program using **NumPy** that finds the indices where elements in array `x` are greater than or equal to their corresponding elements in array `y` has been successfully executed.
