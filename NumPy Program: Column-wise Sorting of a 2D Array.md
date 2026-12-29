@@ -42,4 +42,4 @@ print(sorted_arr)
 <img width="601" height="527" alt="image" src="https://github.com/user-attachments/assets/df6aebba-9e7d-4557-a8d4-dc8af3ff41d0" />
 
 ## Result
-Hence, To write a NumPy program that sorts the elements in each column of a given 2D array in ascending order has been successfully executed.
+Thus, To write a NumPy program that sorts the elements in each column of a given 2D array in ascending order has been successfully executed.
